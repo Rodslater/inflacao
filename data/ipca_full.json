@@ -2810,6 +2810,11 @@
     "Tipo_Variacao": "Mensal"
   },
   {
+    "Data": "2026-11-01",
+    "Variacao": 0.36,
+    "Tipo_Variacao": "Mensal"
+  },
+  {
     "Data": "1980-12-01",
     "Variacao": 99.25,
     "Tipo_Variacao": "Acumulado 12 meses"
@@ -5562,6 +5567,11 @@
   {
     "Data": "2026-10-01",
     "Variacao": 4.63,
+    "Tipo_Variacao": "Acumulado 12 meses"
+  },
+  {
+    "Data": "2026-11-01",
+    "Variacao": 4.82,
     "Tipo_Variacao": "Acumulado 12 meses"
   }
 ]
